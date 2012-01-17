@@ -1,3 +1,5 @@
+# Ag
+
 # Build
 
 First, you'll need to install the dependencies. In addition to the [normal requirements for compiling code](https://help.ubuntu.com/community/CompilingEasyHowTo), Ag requires [PCRE](http://www.pcre.org/). On Ubuntu, run `apt-get install -y libpcre3-dev` to install it. OS X has an older version of PCRE which works fine, but is slower. If you want 20% faster searching, install [homebrew](http://mxcl.github.com/homebrew/), then run `brew install pcre`. You can also build and install PCRE manually. The latest tarballs are [here](ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/).
@@ -16,7 +18,10 @@ If you want to learn more options, run `ag --help` for usage or `man ag` for eve
 
 # Contribute
 
-If you have 
+The best way to improve Ag is to submit a pull request. Code speaks louder than words. That said, if you have ideas for improvements, feel free to suggest them in an [issue](/ggreer/the_silver_searcher/issues).
+
+My goal with Ag is to build a program that does one thing well, so I'm a little wary of feature creep. I'm especially averse to anything that introduces more dependencies. It's entirely possible that my needs differ from yours, so don't take it personally if your pull request isn't merged. The entire project is [Apache Licensed](http://www.apache.org/licenses/LICENSE-2.0.html), so you can take the code and do whatever you want.
+
 
 ## Other stuff you might be interested in
 
