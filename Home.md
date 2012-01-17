@@ -16,6 +16,8 @@ Basic usage of Ag is simple: `cd` to the directory you want to search and run `a
 
 If you want to learn more options, run `ag --help` for usage or `man ag` for even more help.
 
+For more advanced usage, see [Advanced Usage].
+
 # Contribute
 
 The best way to improve Ag is to submit a pull request. Code speaks louder than words. That said, if you have ideas for improvements, feel free to suggest them in an [issue](/ggreer/the_silver_searcher/issues).
