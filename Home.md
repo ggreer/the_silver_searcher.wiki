@@ -16,7 +16,7 @@ Basic usage of Ag is simple: `cd` to the directory you want to search and run `a
 
 If you want to learn more options, run `ag --help` for usage or `man ag` for even more help.
 
-For more advanced usage, see [Advanced Usage].
+For more advanced usage, see [[Advanced Usage]].
 
 # Contribute
 
