@@ -4,7 +4,7 @@
 
 First, you'll need to install the dependencies. In addition to the [normal requirements for compiling code](https://help.ubuntu.com/community/CompilingEasyHowTo), Ag requires [PCRE](http://www.pcre.org/). On Ubuntu, run `apt-get install -y libpcre3-dev` to install it. OS X has an older version of PCRE which works fine, but is slower. If you want 20% faster searching, install [homebrew](http://mxcl.github.com/homebrew/), then run `brew install pcre`. You can also build and install PCRE manually. The latest tarballs are [here](ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/).
 
-Once you've got the dependencies, run `./build.sh` to build Ag.
+Once you have the dependencies, run `./build.sh` to build Ag.
 
 # Install
 
