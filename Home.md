@@ -1,24 +1,24 @@
-## Build
+# Build
 
 First, you'll need to install the dependencies. In addition to the [normal requirements for compiling code](https://help.ubuntu.com/community/CompilingEasyHowTo), Ag requires [PCRE](http://www.pcre.org/). On Ubuntu, run `apt-get install -y libpcre3-dev` to install it. OS X has an older version of PCRE which works fine, but is slower. If you want 20% faster searching, install [homebrew](http://mxcl.github.com/homebrew/), then run `brew install pcre`. You can also build and install PCRE manually. The latest tarballs are [here](ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/).
 
 Once you've got the dependencies, run `./build.sh` to build Ag.
 
-## Install
+# Install
 
     sudo make install
 
-## Use
+# Use
 
 Basic usage of Ag is simple: `cd` to the directory you want to search and run `ag blah` to find instances of "blah". You can also run `ag blah /some/path` if you don't want to `cd`.
 
 If you want to learn more options, run `ag --help` for usage or `man ag` for even more help.
 
-## Contribute
+# Contribute
 
 If you have 
 
-### Other stuff you might be interested in
+## Other stuff you might be interested in
 
 * [Ack](https://github.com/petdance/ack) - Better than grep
 * [AckMate](https://github.com/protocool/AckMate) - An ack-powered replacement for TextMate's slow built-in search.
