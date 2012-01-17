@@ -1,0 +1,14 @@
+# Advanced Usage
+
+# Ignoring files
+
+By default, Ag will read the patterns in .gitignore and .hgignore files in directories it searches. If your source control doesn't care about a file, while should your source-searching program?
+
+## .agignore
+
+You can also create .agignore files to ignore things that are in your source repository. .agignore uses the same patterns as .gitignore and .hgignore.
+
+## Ignoring from the command line
+
+The -G option lets you specify a regex of file names to search. Any file name not matching this pattern will be ignored. For example, `ag -G manager class` will find instances of the string "class" in all files with the string "manager" in their name.
+
