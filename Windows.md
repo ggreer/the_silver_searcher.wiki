@@ -2,6 +2,6 @@ Install [MinGW](http://www.mingw.org/) and [MSYS](http://www.mingw.org/wiki/MSYS
 
 `mingw-get autotools`
 
-Install [PCRE for Windows](http://gnuwin32.sourceforge.net/packages/pcre.htm)
+Install [PCRE for Windows](http://gnuwin32.sourceforge.net/packages/pcre.htm). Make sure you install it to 
 
 Run `build.sh`.
