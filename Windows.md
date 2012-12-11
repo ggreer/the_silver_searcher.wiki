@@ -7,8 +7,9 @@ Install [PCRE for Windows](http://gnuwin32.sourceforge.net/packages/pcre.htm). M
 Run `build.sh`.
 
 
-##If you have [chocolatey](http://chocolatey.org/) installed this can be quite easy
+###If you have [chocolatey](http://chocolatey.org/) installed this can be quite easy
 
 ```
 cinst mingw
+mingw-get autotools
 ```
