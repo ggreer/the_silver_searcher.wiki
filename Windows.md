@@ -11,5 +11,5 @@ Run `build.sh`.
 
 ```
 cinst mingw
-mingw-get autotools
+mingw-get install autotools
 ```
