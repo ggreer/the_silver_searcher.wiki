@@ -17,3 +17,4 @@ mingw-get install autotools
 
 PCRE from here: http://sourceforge.net/projects/gnuwin32/files/pcre/
 
+- by default it installs to: ```C:\Program Files (x86)\GnuWin32```
