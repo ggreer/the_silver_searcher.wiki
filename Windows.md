@@ -14,7 +14,9 @@ cinst mingw
 REM add C:\mingw\bin to your path
 mingw-get install autotools
 REM get PCRE
-git clone 
+git clone git://github.com/ggreer/the_silver_searcher.git
+cd the_silver_searcher
+./build.sh
 ```
 
 PCRE from here: http://sourceforge.net/projects/gnuwin32/files/pcre/
