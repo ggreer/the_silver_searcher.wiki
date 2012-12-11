@@ -11,5 +11,6 @@ Run `build.sh`.
 
 ```
 cinst mingw
+REM add C:\mingw\bin to your path
 mingw-get install autotools
 ```
