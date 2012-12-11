@@ -13,6 +13,8 @@ Run `build.sh`.
 cinst mingw
 REM add C:\mingw\bin to your path
 mingw-get install autotools
+REM get PCRE
+git clone 
 ```
 
 PCRE from here: http://sourceforge.net/projects/gnuwin32/files/pcre/
