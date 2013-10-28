@@ -1,3 +1,5 @@
+## Compile using MinGW
+
 Install [MinGW](http://www.mingw.org/) and [MSYS](http://www.mingw.org/wiki/MSYS) ([download page](http://sourceforge.net/projects/mingw/files/)).
 
 `mingw-get install autotools`
@@ -22,3 +24,7 @@ cd the_silver_searcher
 PCRE from here: http://sourceforge.net/projects/gnuwin32/files/pcre/
 
 - by default it installs to: ```C:\Program Files (x86)\GnuWin32```
+
+## Native Visual Studio port
+
+Or you can use native Visual Studio port: https://github.com/kjk/the_silver_searcher (compile instructions at: https://github.com/kjk/the_silver_searcher/blob/master/README-WINDOWS.md)
