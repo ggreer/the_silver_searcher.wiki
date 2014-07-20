@@ -2,7 +2,7 @@
 
 # Ignoring files
 
-By default, Ag will read the patterns in .gitignore and .hgignore files in directories it searches. If your source control doesn't care about a file, while should your source-searching program?
+By default, Ag will read the patterns in .gitignore and .hgignore files in directories it searches. If your source control doesn't care about a file, why should your source-searching program?
 
 ## .agignore
 
