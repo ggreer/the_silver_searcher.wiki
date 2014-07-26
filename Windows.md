@@ -18,7 +18,7 @@ cd the_silver_searcher
 ./build.sh
 ```
 
-## If you have [chocolatey](http://chocolatey.org/) installed this can be quite easy.
+## Using [chocolatey](http://chocolatey.org/) (easy)
 
 TODO: demo chocolatey installation.
 
