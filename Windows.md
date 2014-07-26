@@ -4,7 +4,7 @@ Install [MinGW](http://www.mingw.org/) and [MSYS](http://www.mingw.org/wiki/MSYS
 
 `mingw-get install autotools`
 
-Install [PCRE for Windows](http://gnuwin32.sourceforge.net/packages/pcre.htm). Make sure you install it to ```/mingw```, which is ```C:\MinGW``` by default.
+Install [PCRE for Windows](http://gnuwin32.sourceforge.net/packages/pcre.htm). Make sure you install it to ```/mingw```, which is ```C:\MinGW``` by default. See the [MinGW quickstart guide](http://www.mingw.org/wiki/Getting_Started#toc2) for more information on paths.
 
 Run `build.sh`.
 
