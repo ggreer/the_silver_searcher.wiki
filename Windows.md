@@ -8,9 +8,6 @@ Install [PCRE for Windows](http://gnuwin32.sourceforge.net/packages/pcre.htm). M
 
 Run `build.sh`.
 
-
-###If you have [chocolatey](http://chocolatey.org/) installed this can be quite easy
-
 ```
 cinst mingw
 REM Add C:\mingw\bin to your path.
@@ -21,9 +18,9 @@ cd the_silver_searcher
 ./build.sh
 ```
 
-PCRE from here: http://sourceforge.net/projects/gnuwin32/files/pcre/
+## If you have [chocolatey](http://chocolatey.org/) installed this can be quite easy.
 
-- by default it installs to: ```C:\Program Files (x86)\GnuWin32```
+TODO: demo chocolatey installation.
 
 ## Native Visual Studio port
 
