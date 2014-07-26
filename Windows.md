@@ -13,9 +13,9 @@ Run `build.sh`.
 
 ```
 cinst mingw
-REM add C:\mingw\bin to your path
+REM Add C:\mingw\bin to your path.
 mingw-get install autotools
-REM get PCRE
+REM Get PCRE.
 git clone git://github.com/ggreer/the_silver_searcher.git
 cd the_silver_searcher
 ./build.sh
