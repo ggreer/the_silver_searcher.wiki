@@ -1,5 +1,13 @@
 There are several ways to install The Silver Searcher on Windows.
 
+## Install using [chocolatey](http://chocolatey.org/) (easy)
+
+The [chocolatey silver searcher package](https://chocolatey.org/packages/ag) can be installed using
+
+```choco install ag```
+
+It will automatically fetch any required dependencies.
+
 ## Compile using MinGW
 
 Install [MinGW](http://www.mingw.org/) and [MSYS](http://www.mingw.org/wiki/MSYS) ([download page](http://sourceforge.net/projects/mingw/files/)).
@@ -19,10 +27,6 @@ git clone git://github.com/ggreer/the_silver_searcher.git
 cd the_silver_searcher
 ./build.sh
 ```
-
-## Install using [chocolatey](http://chocolatey.org/) (easy)
-
-TODO: demo chocolatey installation.
 
 ## Native Visual Studio port
 
