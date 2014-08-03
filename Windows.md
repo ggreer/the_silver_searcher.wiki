@@ -6,7 +6,7 @@ The [chocolatey silver searcher package](https://chocolatey.org/packages/ag) can
 
 ```choco install ag```
 
-It will automatically fetch any required dependencies. Note that cocolatey packages are sometimes behind the latest silver searcher release.
+It will automatically fetch any required dependencies. Note that chocolatey packages are sometimes behind the latest silver searcher release.
 
 ## Compile using MinGW
 
