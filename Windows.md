@@ -31,3 +31,14 @@ cd the_silver_searcher
 ## Native Visual Studio port
 
 Or you can use native Visual Studio port: https://github.com/kjk/the_silver_searcher (compile instructions at: https://github.com/kjk/the_silver_searcher/blob/master/README-WINDOWS.md)
+
+## Compile using Cygwin
+
+```
+# if you don't have cyg-apt
+wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg
+install apt-cyg /bin
+# then
+apt-cyg install automake gcc-core libpcre-devel liblzma-devel
+./build.sh && make install
+```
