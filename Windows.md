@@ -35,7 +35,7 @@ Or you can use native Visual Studio port: https://github.com/kjk/the_silver_sear
 ## Compile using Cygwin
 
 ```
-# if you don't have cyg-apt
+# if you don't have apt-cyg
 wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg
 install apt-cyg /bin
 # then
