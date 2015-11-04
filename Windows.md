@@ -39,6 +39,6 @@ Or you can use native Visual Studio port: https://github.com/kjk/the_silver_sear
 wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg
 install apt-cyg /bin
 # then
-apt-cyg install automake pkg-config gcc-core libpcre-devel liblzma-devel
+apt-cyg install automake pkg-config gcc-core libpcre-devel liblzma-devel make
 ./build.sh && make install
 ```
