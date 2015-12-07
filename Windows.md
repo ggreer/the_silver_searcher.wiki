@@ -40,5 +40,7 @@ wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg
 install apt-cyg /bin
 # then
 apt-cyg install automake pkg-config gcc-core libpcre-devel liblzma-devel make
+git clone git://github.com/ggreer/the_silver_searcher.git
+cd the_silver_searcher
 ./build.sh && make install
 ```
