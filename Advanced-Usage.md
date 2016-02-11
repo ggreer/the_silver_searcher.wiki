@@ -6,7 +6,7 @@ By default, Ag will read the patterns in .gitignore and .hgignore files in direc
 
 ## .agignore
 
-You can also create .agignore files to ignore things that are in your source repository. .agignore uses the same patterns as .gitignore and .hgignore. Using .agignore can drastically improve search speeds. A common speedup is to ignore extern.  If you want a global `.agignore` file, consider adding this alias: `alias ag='ag --path-to-agignore=~/.agignore` to your `~/.bash_profile` (or similar) file.
+You can also create .agignore files to ignore things that are in your source repository. .agignore uses the same patterns as .gitignore and .hgignore. Using .agignore can drastically improve search speeds. A common speedup is to ignore extern.  If you want a global `.agignore` file, consider adding this alias: `alias ag='ag --path-to-agignore=~/.agignore'` to your `~/.bash_profile` (or similar) file.
 
 ## Ignoring from the command line
 
