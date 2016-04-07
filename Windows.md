@@ -32,15 +32,6 @@ cd the_silver_searcher
 
 Or you can use native Visual Studio port: https://github.com/kjk/the_silver_searcher (compile instructions at: https://github.com/kjk/the_silver_searcher/blob/master/README-WINDOWS.md)
 
-## Compile using Cygwin
+## Using Cygwin
 
-```
-# if you don't have apt-cyg
-wget rawgit.com/transcode-open/apt-cyg/master/apt-cyg
-install apt-cyg /bin
-# then
-apt-cyg install automake pkg-config gcc-core libpcre-devel liblzma-devel make
-git clone git://github.com/ggreer/the_silver_searcher.git
-cd the_silver_searcher
-./build.sh && make install
-```
+Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
