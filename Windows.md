@@ -35,3 +35,9 @@ Or you can use native Visual Studio port: https://github.com/kjk/the_silver_sear
 ## Using Cygwin
 
 Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
+
+## Install using [Scoop](http://scoop.sh/) (easy)
+
+The [Scoop silver searcher package](https://github.com/lukesampson/scoop/blob/master/bucket/ag.json) can be installed using
+
+```scoop install ag```
