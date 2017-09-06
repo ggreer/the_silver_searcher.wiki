@@ -6,9 +6,13 @@ By default, Ag will read the patterns in .gitignore and .hgignore files in direc
 
 Currently double asterisks `**` patterns in .gitignore and .hgignore are not recognized. See [this issue](https://github.com/ggreer/the_silver_searcher/issues/530) for details and workaround.
 
-## .agignore
+## .ignore
 
-You can also create .agignore files to ignore things that are in your source repository. .agignore uses the same patterns as .gitignore and .hgignore. Using .agignore can drastically improve search speeds. A common speedup is to ignore extern.  If you want a global `.agignore` file, consider adding this alias: `alias ag='ag --path-to-ignore ~/.agignore'` to your `~/.bash_profile` (or similar) file.
+You can also create `.ignore` files to ignore things that are in your source repository. `.ignore` uses the same patterns as `.gitignore` and `.hgignore`. Using `.ignore` can drastically improve search speeds. A common speedup is to ignore extern.  If you want a global `.ignore` file, consider adding this alias: `alias ag='ag --path-to-ignore ~/.ignore'` to your `~/.bash_profile` (or similar) file.
+
+### .agignore
+
+The `.agignore` file was removed in favor of `.ignore` as part of the 2.0.0 release.
 
 ## Ignoring from the command line
 
