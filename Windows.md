@@ -1,12 +1,26 @@
 There are several ways to install The Silver Searcher on Windows.
 
-## Install using [chocolatey](http://chocolatey.org/) (easy)
+# Install Binaries (easy)
+
+## Install using [Scoop](http://scoop.sh/)
+
+The [Scoop silver searcher package](https://github.com/lukesampson/scoop/blob/master/bucket/ag.json) can be installed using
+
+```scoop install ag```
+
+## Install from the unofficial Win32 daily builds
+
+Nightly builds, as a single executable [available as GitHub releases](https://github.com/k-takata/the_silver_searcher-win32/releases). These are built with MSYS, and are current with the most recent silver searcher release.
+
+## Install using [chocolatey](http://chocolatey.org/)
 
 The [chocolatey silver searcher package](https://chocolatey.org/packages/ag) can be installed using
 
 ```choco install ag```
 
 It will automatically fetch any required dependencies. Note that chocolatey packages are sometimes behind the latest silver searcher release.
+
+# Compile from Source
 
 ## Compile using MinGW
 
@@ -35,9 +49,3 @@ Or you can use native Visual Studio port: https://github.com/kjk/the_silver_sear
 ## Using Cygwin
 
 Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
-
-## Install using [Scoop](http://scoop.sh/) (easy)
-
-The [Scoop silver searcher package](https://github.com/lukesampson/scoop/blob/master/bucket/ag.json) can be installed using
-
-```scoop install ag```
