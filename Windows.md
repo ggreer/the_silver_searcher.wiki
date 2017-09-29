@@ -20,6 +20,10 @@ The [chocolatey silver searcher package](https://chocolatey.org/packages/ag) can
 
 It will automatically fetch any required dependencies. Note that chocolatey packages are sometimes behind the latest silver searcher release.
 
+## Using Cygwin
+
+Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
+
 # Compile from Source
 
 ## Compile using MinGW
@@ -46,6 +50,4 @@ cd the_silver_searcher
 
 Or you can use native Visual Studio port: https://github.com/kjk/the_silver_searcher (compile instructions at: https://github.com/kjk/the_silver_searcher/blob/master/README-WINDOWS.md)
 
-## Using Cygwin
 
-Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
