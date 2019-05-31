@@ -4,7 +4,11 @@
 
 By default, Ag will read the patterns in .gitignore and .hgignore files in directories it searches. If your source control doesn't care about a file, why should your source-searching program?
 
-Currently double asterisks `**` patterns in .gitignore and .hgignore are not recognized. See [this issue](https://github.com/ggreer/the_silver_searcher/issues/530) for details and workaround.
+* Patterns with Single asterisks `*` must be prefixed with a leading `/`. Example:
+  * Bad: `my-folder/*/vendor/*`
+  * Good: `/my-folder/*/vendor/*`
+* Currently double asterisks `**` patterns in .gitignore and .hgignore are not recognized. 
+  * See [this issue](https://github.com/ggreer/the_silver_searcher/issues/530) for details and workaround.
 
 ## .ignore
 
