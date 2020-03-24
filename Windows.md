@@ -4,7 +4,7 @@ There are several ways to install The Silver Searcher on Windows.
 
 ## Install using [Scoop](http://scoop.sh/)
 
-The [Scoop silver searcher package](https://github.com/lukesampson/scoop/blob/master/bucket/ag.json) can be installed using
+The [Scoop silver searcher package](https://github.com/ScoopInstaller/Main/blob/master/bucket/ag.json) can be installed using
 
 ```scoop install ag```
 
