@@ -22,13 +22,13 @@ It will automatically fetch any required dependencies. Note that chocolatey pack
 
 ## Using Cygwin
 
-Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
+Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://linkify.me/BGmTqu0) and select it from the "Select Packages" screen.
 
 # Compile from Source
 
 ## Compile using MinGW
 
-Install [MinGW](http://www.mingw.org/) and [MSYS](http://www.mingw.org/wiki/MSYS) ([download page](http://sourceforge.net/projects/mingw/files/)).
+Install [MinGW](https://linkify.me/rSd4cwg) and [MSYS](https://linkify.me/rSd4cwg) ([download page](https://linkify.me/rSd4cwg)).
 
 `mingw-get install autotools`
 
