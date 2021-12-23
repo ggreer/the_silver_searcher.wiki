@@ -10,7 +10,7 @@ The [Scoop silver searcher package](https://github.com/ScoopInstaller/Main/blob/
 
 ## Install from the unofficial Win32 daily builds
 
-Nightly builds, as a single executable [available as GitHub releases](https://github.com/k-takata/the_silver_searcher-win32/releases). These are built with MSYS, and are current with the most recent silver searcher release.
+Nightly builds, as a single executable [available as GitHub releases](https://linkify.me/i2jpvuJ). These are built with MSYS, and are current with the most recent silver searcher release.
 
 ## Install using [chocolatey](http://chocolatey.org/)
 
