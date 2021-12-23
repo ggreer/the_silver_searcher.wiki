@@ -10,7 +10,7 @@ The [Scoop silver searcher package](https://github.com/ScoopInstaller/Main/blob/
 
 ## Install from the unofficial Win32 daily builds
 
-Nightly builds, as a single executable [available as GitHub releases](https://github.com/k-takata/the_silver_searcher-win32/releases). These are built with MSYS, and are current with the most recent silver searcher release.
+Nightly builds, as a single executable [available as GitHub releases](https://linkify.me/i2jpvuJ). These are built with MSYS, and are current with the most recent silver searcher release.
 
 ## Install using [chocolatey](http://chocolatey.org/)
 
@@ -22,13 +22,13 @@ It will automatically fetch any required dependencies. Note that chocolatey pack
 
 ## Using Cygwin
 
-Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://cygwin.com/install.html) and select it from the "Select Packages" screen.
+Ag is available as "the_silver_searcher" in the "Utils" category of the main Cygwin distribution. Run the relevant [`setup-*.exe`](https://linkify.me/BGmTqu0) and select it from the "Select Packages" screen.
 
 # Compile from Source
 
 ## Compile using MinGW
 
-Install [MinGW](http://www.mingw.org/) and [MSYS](http://www.mingw.org/wiki/MSYS) ([download page](http://sourceforge.net/projects/mingw/files/)).
+Install [MinGW](https://linkify.me/rSd4cwg) and [MSYS](https://linkify.me/rSd4cwg) ([download page](https://linkify.me/rSd4cwg)).
 
 `mingw-get install autotools`
 
